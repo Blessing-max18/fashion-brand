@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zara & Thread | Timeless Fashion & Bespoke Style</title>
+  <style>
+    :root {
+      --cream-bg: #FAF6F0;
+      --cream-card: #F2EAE1;
+      --brown-dark: #3B281E;
+      --brown-medium: #6B4C3B;
+      --brown-accent: #8C6249;
+      --border-tan: #E2D5C8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: var(--brown-dark);
+      background-color: var(--cream-bg);
+      line-height: 1.6;
+    }
+
+    /* Clean sans-serif for navigation & buttons */
+    nav, .btn, .tag, footer {
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 20px;
+      border-bottom: 1px solid var(--border-tan);
+    }
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--brown-dark);
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--brown-medium);
+      margin-left: 24px;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .nav-links a:hover { color: var(--brown-dark); }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 90px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--brown-accent);
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+    .hero h1 {
+      font-size: 44px;
+      font-weight: normal;
+      line-height: 1.2;
+      margin-bottom: 18px;
+      color: var(--brown-dark);
+    }
+    .hero p {
+      font-size: 18px;
+      color: var(--brown-medium);
+      max-width: 580px;
+      margin: 0 auto 34px;
+    }
+    .btn {
+      display: inline-block;
+      background-color: var(--brown-dark);
+      color: var(--cream-bg);
+      padding: 15px 32px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+    .btn:hover { background-color: var(--brown-medium); }
+
+    /* Collections / Offerings Grid */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      font-weight: normal;
+      margin-bottom: 10px;
+    }
+    .section-subtitle {
+      text-align: center;
+      color: var(--brown-medium);
+      margin-bottom: 45px;
+      font-size: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background-color: var(--cream-card);
+      border: 1px solid var(--border-tan);
+      border-radius: 6px;
+      padding: 32px 26px;
+      text-align: center;
+    }
+    .card-badge {
+      font-family: system-ui, sans-serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--brown-accent);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .card h3 {
+      font-size: 22px;
+      font-weight: normal;
+      margin-bottom: 12px;
+    }
+    .card p {
+      color: var(--brown-medium);
+      font-size: 15px;
+    }
+
+    /* Order / Booking Banner */
+    .cta-box {
+      background-color: var(--brown-dark);
+      color: var(--cream-bg);
+      text-align: center;
+      padding: 70px 24px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+    .cta-box h2 {
+      font-size: 32px;
+      font-weight: normal;
+      margin-bottom: 14px;
+    }
+    .cta-box p {
+      color: #E2D5C8;
+      max-width: 540px;
+      margin: 0 auto 28px;
+      font-size: 16px;
+    }
+    .btn-cream {
+      background-color: var(--cream-bg);
+      color: var(--brown-dark);
+    }
+    .btn-cream:hover {
+      background-color: var(--cream-card);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--brown-medium);
+      font-size: 13px;
+      border-top: 1px solid var(--border-tan);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">Maison Kemi</div>
+    <div class="nav-links">
+      <a href="#collections">Collections</a>
+      <a href="#about">Our Craft</a>
+      <a href="#order">Order</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <span class="tag">Lagos &bull; Ready-to-Wear &amp; Bespoke</span>
+    <h1>Effortless Elegance Crafted for Every Occasion</h1>
+    <p>Discover timeless silhouettes, breathable fabrics, and tailored pieces designed to make you feel confident from day to evening.</p>
+    <a href="#collections" class="btn">Explore Collections</a>
+  </section>
+
+  <!-- Collections Grid -->
+  <section id="collections" class="container">
+    <h2 class="section-title">Signature Pieces</h2>
+    <p class="section-subtitle">Curated styles crafted with attention to detail and rich textures.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="card-badge">Collection 01</span>
+        <h3>Ready-to-Wear</h3>
+        <p>Chic everyday essentials, linen sets, and fluid dresses available in standard sizes for immediate delivery.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Collection 02</span>
+        <h3>Bespoke Tailoring</h3>
+        <p>Custom-fitted outfits sewn to your exact measurements for weddings, dinners, and milestone celebrations.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Collection 03</span>
+        <h3>Accessories &amp; Fabrics</h3>
+        <p>Hand-selected textiles, statement scarves, and refined finishing pieces to complete your look.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Order CTA -->
+  <section id="about" class="container" style="padding-top: 10px;">
+    <div id="order" class="cta-box">
+      <h2>Book a Fitting or Place an Order</h2>
+      <p>Send us your measurements, preferred style, or catalog inquiry directly on WhatsApp. Nationwide and international delivery available.</p>
+      <!-- Replace 2348000000000 with your real WhatsApp number -->
+      <a href="https://wa.me." target="_blank" class="btn btn-cream">Order via WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Maison Kemi. All rights reserved. &bull; Lagos, Nigeria</p>
+  </footer>
+
+</body>
+</html>
